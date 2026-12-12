@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://btjqc3ifvudii"]
+
+[ext_resource type="Texture2D" uid="uid://bxf8jdegle8j7" path="res://sprits/caracter_flag.png" id="1_ou1un"]
+[ext_resource type="Script" uid="uid://c4v1mbrt46wqe" path="res://scripts/area_object/win_flag.gd" id="1_xphpd"]
+[ext_resource type="Script" uid="uid://c0gmrwd73k64b" path="res://scripts/point_light_2d.gd" id="3_r6qfa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h0xhd"]
+size = Vector2(16, 32)
+
+[sub_resource type="Gradient" id="Gradient_0p76x"]
+offsets = PackedFloat32Array(0, 0.0022935779, 0.7224771)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 0.13990825, 0.13990825, 0.13990825, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xphpd"]
+gradient = SubResource("Gradient_0p76x")
+fill = 1
+fill_from = Vector2(0.5068259, 0.5238908)
+fill_to = Vector2(1, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=787333467]
+script = ExtResource("1_xphpd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=285663977]
+shape = SubResource("RectangleShape2D_h0xhd")
+
+[node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D" unique_id=910685670]
+texture = ExtResource("1_ou1un")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=560125840]
+position = Vector2(7.999997, 8)
+scale = Vector2(1, 1.0000001)
+color = Color(0.81055665, 0.83357966, 0.5929378, 1)
+energy = 1.15
+texture = SubResource("GradientTexture2D_xphpd")
+texture_scale = 3.7
+script = ExtResource("3_r6qfa")

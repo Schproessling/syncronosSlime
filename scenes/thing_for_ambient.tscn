@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://dqsi33ndwljt"]
+
+[ext_resource type="Texture2D" uid="uid://buhijhjyhin7t" path="res://sprits/thing_on_wall.png" id="1_2f3jv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wd4ia"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_737bm"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xja0m"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yupkm"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86hwo"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2vt3"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t4k7u"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qbw5"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mp3yf"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctayo"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kunbm"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbm84"]
+atlas = ExtResource("1_2f3jv")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h0xhd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wd4ia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_737bm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xja0m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yupkm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86hwo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w2vt3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t4k7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qbw5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mp3yf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ctayo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kunbm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbm84")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.17
+}]
+
+[node name="thing_for_ambient" type="Node2D" unique_id=2134167099]
+
+[node name="Gorge_can_moonwalk" type="AnimatedSprite2D" parent="." unique_id=686982619]
+sprite_frames = SubResource("SpriteFrames_h0xhd")
+autoplay = "default"
+frame_progress = 0.49264333

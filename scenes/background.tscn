@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b2n46nupvvqay"]
+
+[ext_resource type="Texture2D" uid="uid://t365akoi0ymq" path="res://sprits/Background_new2.png" id="1_bkp1e"]
+
+[node name="Sprite2D2" type="Sprite2D" unique_id=1558793183]
+texture_repeat = 2
+position = Vector2(3, -108)
+texture = ExtResource("1_bkp1e")
+region_enabled = true
+region_rect = Rect2(170, 100, 5000, 5000)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1409354177]
+color = Color(0.26147637, 0.26147658, 0.26147652, 1)

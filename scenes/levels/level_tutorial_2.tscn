@@ -1,0 +1,264 @@
+[gd_scene format=4 uid="uid://fdlw3q1f3tif"]
+
+[ext_resource type="Script" uid="uid://c1f68u0alsebe" path="res://scripts/levels/level_tutorial_2.gd" id="1_fegtf"]
+[ext_resource type="PackedScene" uid="uid://bqhot30nwxek3" path="res://scenes/word_boundary.tscn" id="2_fegtf"]
+[ext_resource type="Script" uid="uid://b0ntiw22lw3xh" path="res://scripts/cameras/camera_tutorial_level2_2d.gd" id="2_gs6cg"]
+[ext_resource type="Texture2D" uid="uid://bc62b21pjpcgw" path="res://sprits/level_sprite.png" id="3_tg57r"]
+[ext_resource type="PackedScene" uid="uid://b2n46nupvvqay" path="res://scenes/background.tscn" id="4_hoate"]
+[ext_resource type="Texture2D" uid="uid://cj5e6t0tqpl2a" path="res://sprits/chain_spriteshet.png" id="4_tg57r"]
+[ext_resource type="PackedScene" uid="uid://dp2ijtclv5a0s" path="res://scenes/caracter.tscn" id="5_2oxo4"]
+[ext_resource type="Texture2D" uid="uid://rfyl3q4uupum" path="res://sprits/A+Q_symbol.png" id="5_fegtf"]
+[ext_resource type="PackedScene" uid="uid://clixwyebyebd2" path="res://scenes/win_area.tscn" id="6_66mjf"]
+[ext_resource type="Texture2D" uid="uid://cuhs6lkrc87cn" path="res://sprits/stuffaufdembodenzeug.png" id="7_fcyr3"]
+[ext_resource type="Texture2D" uid="uid://bxgs8i5tjc4yw" path="res://sprits/space_symbol.png" id="7_gs6cg"]
+[ext_resource type="FontFile" uid="uid://dw07s1xnwn8c" path="res://augiepixel.ttf" id="10_2oxo4"]
+[ext_resource type="PackedScene" uid="uid://dqsi33ndwljt" path="res://scenes/thing_for_ambient.tscn" id="11_fcyr3"]
+[ext_resource type="AudioStream" uid="uid://2gc1coefhs78" path="res://sound/Soundtrack—synchronesSlime-3.mp3" id="13_gs6cg"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hoate"]
+texture = ExtResource("4_tg57r")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_2oxo4"]
+sources/0 = SubResource("TileSetAtlasSource_hoate")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fegtf"]
+texture = ExtResource("3_tg57r")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+1:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jkvnn"]
+texture = ExtResource("7_fcyr3")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_jkvnn"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_fegtf")
+sources/1 = SubResource("TileSetAtlasSource_jkvnn")
+
+[sub_resource type="LabelSettings" id="LabelSettings_7y3l7"]
+font = ExtResource("10_2oxo4")
+font_size = 50
+
+[sub_resource type="LabelSettings" id="LabelSettings_bu160"]
+font = ExtResource("10_2oxo4")
+font_size = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_2oxo4"]
+font = ExtResource("10_2oxo4")
+font_size = 15
+
+[sub_resource type="LabelSettings" id="LabelSettings_66mjf"]
+font = ExtResource("10_2oxo4")
+font_size = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_gs6cg"]
+font = ExtResource("10_2oxo4")
+font_size = 50
+
+[node name="level_tutorial_2" type="Node2D" unique_id=1319545667]
+script = ExtResource("1_fegtf")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2110024787]
+script = ExtResource("2_gs6cg")
+zoom_geschwindigkeit = 2.0
+
+[node name="word_boundary" parent="." unique_id=826962607 instance=ExtResource("2_fegtf")]
+
+[node name="Sprite2D2" parent="." unique_id=1558793183 instance=ExtResource("4_hoate")]
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=387385623]
+tile_map_data = PackedByteArray("AAAAAP//AAABAAAAAAAAAP7/AAABAAAAAAAAAP3/AAABAAAAAAAFAP//AAABAAAAAAAFAP7/AAABAAAAAAAFAPz/AAABAAAAAAAFAP3/AAABAAAAAAAFAAEAAAABAAAAAAAFAAIAAAABAAAAAAAAAAEAAAABAAAAAAAAAAIAAAABAAAAAAAAAAMAAAABAAAAAAAFAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAPX/AAABAAAAAAAAAPb/AAABAAAAAAAAAPf/AAABAAAAAAAAAPj/AAABAAAAAAAAAPn/AAABAAAAAAAAAPr/AAABAAAAAAAAAPv/AAABAAAAAAAAAPz/AAABAAAAAAAFAPT/AAABAAAAAAAFAPX/AAABAAAAAAAFAPb/AAABAAAAAAAFAPf/AAABAAAAAAAFAPj/AAABAAAAAAAFAPn/AAABAAAAAAAFAPr/AAABAAAAAAAFAPv/AAABAAAAAAAAAOz/AAABAAAAAAAAAO3/AAABAAAAAAAAAO7/AAABAAAAAAAAAO//AAABAAAAAAAAAPD/AAABAAAAAAAAAPH/AAABAAAAAAAAAPL/AAABAAAAAAAAAPP/AAABAAAAAAAAAPT/AAABAAAAAAAFAOz/AAABAAAAAAAFAO3/AAABAAAAAAAFAO7/AAABAAAAAAAFAO//AAABAAAAAAAFAPD/AAABAAAAAAAFAPH/AAABAAAAAAAFAPL/AAABAAAAAAAFAPP/AAABAAAAAAAAAOP/AAABAAAAAAAAAOT/AAABAAAAAAAAAOX/AAABAAAAAAAAAOb/AAABAAAAAAAAAOf/AAABAAAAAAAAAOj/AAABAAAAAAAAAOn/AAABAAAAAAAAAOr/AAABAAAAAAAAAOv/AAABAAAAAAAFAOP/AAABAAAAAAAFAOT/AAABAAAAAAAFAOX/AAABAAAAAAAFAOb/AAABAAAAAAAFAOf/AAABAAAAAAAFAOj/AAABAAAAAAAFAOn/AAABAAAAAAAFAOr/AAABAAAAAAAFAOv/AAABAAAAAAA=")
+tile_set = SubResource("TileSet_2oxo4")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1667662846]
+tile_map_data = PackedByteArray("AAAAAAAAAAABAAAAAAABAAAAAAABAAAAAAAFAAAAAAABAAAAAAAGAAAAAAABAAAAAAD//wAAAAABAAAAAAAEAAAAAAABAAAAAAAAAP//AAABAAIAAAAAAP7/AAABAAEAAAAHAAAAAQADAAMAAAACAAAAAQADAAMAAAACAAEAAQADAAMAAAADAAAAAQACAAMAAAADAAEAAQACAAMAAAADAAIAAQACAAMAAAD+/wAAAQACAAMAAAD+/wEAAQACAAMAAAABAP//AQADAAAAAAD/////AQADAAEAAAAEAP//AQADAAEAAAAGAP//AQADAAIAAAAFAP//AQADAAEAAAA=")
+tile_set = SubResource("TileSet_jkvnn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1669817127]
+position = Vector2(48, -30)
+texture = ExtResource("5_fegtf")
+
+[node name="caracter" parent="." unique_id=1790681663 instance=ExtResource("5_2oxo4")]
+position = Vector2(80, -49)
+scale = Vector2(1, 1)
+
+[node name="win_area" parent="." unique_id=1380070765 instance=ExtResource("6_66mjf")]
+position = Vector2(8, -16)
+
+[node name="thing_for_ambient" parent="." unique_id=2134167099 instance=ExtResource("11_fcyr3")]
+position = Vector2(-136, -99)
+scale = Vector2(2, 2)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1516964370]
+unique_name_in_owner = true
+visible = false
+
+[node name="gameover_label(restart)" type="Label" parent="CanvasLayer" unique_id=142346709]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 45
+text = "restart level
+
+"
+label_settings = SubResource("LabelSettings_7y3l7")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="gameover_label" type="Label" parent="CanvasLayer" unique_id=1193747110]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 70
+text = "Game over
+
+"
+label_settings = SubResource("LabelSettings_bu160")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="augie_this_is_your_font" type="Label" parent="CanvasLayer" unique_id=2050254084]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -74.5
+offset_top = -23.0
+offset_right = 74.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "augie this is your font :3"
+label_settings = SubResource("LabelSettings_2oxo4")
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer" unique_id=658562100]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -125.0
+offset_top = -295.0
+offset_right = 125.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/CenterContainer" unique_id=144084076]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("7_gs6cg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1945894860]
+unique_name_in_owner = true
+visible = false
+
+[node name="victory_label" type="Label" parent="CanvasLayer2" unique_id=157403105]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 70
+text = "VICTORY
+
+"
+label_settings = SubResource("LabelSettings_66mjf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="victory_label(next_level)" type="Label" parent="CanvasLayer2" unique_id=69200584]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 45
+text = "next level
+
+"
+label_settings = SubResource("LabelSettings_gs6cg")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="augie_this_is_your_font" type="Label" parent="CanvasLayer2" unique_id=1550484201]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -74.5
+offset_top = -23.0
+offset_right = 74.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "augie this is your font :3"
+label_settings = SubResource("LabelSettings_2oxo4")
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer2" unique_id=1932655589]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -125.0
+offset_top = -295.0
+offset_right = 125.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer2/CenterContainer" unique_id=1664768591]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+texture = ExtResource("7_gs6cg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1663644741]
+color = Color(0.45064825, 0.4506483, 0.45064813, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1022016283]
+stream = ExtResource("13_gs6cg")
+volume_db = -7.0
+autoplay = true
+playback_type = 1

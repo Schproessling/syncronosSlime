@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://clixwyebyebd2"]
+
+[ext_resource type="Script" uid="uid://psl2s2hfw4ql" path="res://scripts/area_object/win_area.gd" id="1_ito5k"]
+[ext_resource type="PackedScene" uid="uid://btjqc3ifvudii" path="res://scenes/win_flag.tscn" id="2_e0fpl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h0xhd"]
+size = Vector2(14, 30)
+
+[node name="win_area" type="Area2D" unique_id=1380070765]
+script = ExtResource("1_ito5k")
+szene_zum_spawnen = ExtResource("2_e0fpl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=869868049]
+shape = SubResource("RectangleShape2D_h0xhd")
+
+[node name="win_flag" parent="." unique_id=787333467 instance=ExtResource("2_e0fpl")]
+visible = false
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

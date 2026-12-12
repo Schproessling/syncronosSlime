@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bqhot30nwxek3"]
+
+[ext_resource type="Script" uid="uid://dtkd3qvhsfa5j" path="res://scripts/word_boundary.gd" id="1_3x3q3"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_fx7g7"]
+
+[node name="word_boundary" type="Area2D" unique_id=826962607]
+script = ExtResource("1_3x3q3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=199189001]
+position = Vector2(0, 500)
+shape = SubResource("WorldBoundaryShape2D_fx7g7")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

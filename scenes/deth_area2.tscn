@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://q4ys2q8ffcky"]
+
+[ext_resource type="Script" uid="uid://dtkd3qvhsfa5j" path="res://scripts/word_boundary.gd" id="1_nmicp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h0xhd"]
+size = Vector2(104, 20)
+
+[node name="deth_area" type="Area2D" unique_id=826962607]
+script = ExtResource("1_nmicp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=199189001]
+position = Vector2(0, 500)
+shape = SubResource("RectangleShape2D_h0xhd")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
