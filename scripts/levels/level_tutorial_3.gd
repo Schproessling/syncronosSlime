@@ -24,13 +24,13 @@ func _process(_delta: float) -> void:
 		if is_instance_valid(spieler) and not spieler.is_queued_for_deletion():
 			anzahl_lebend += 1
 			
-	# 3. Wenn 0 Spieler übrig sind -> Aktion ausführen!
+	
 	if anzahl_lebend == 0:
 		aktion_ausgefuehrt = true
 		alle_spieler_weg()
 
 func alle_spieler_weg() -> void:
-	# Alle aktuellen Win-Flags aus der Gruppe "win_flag" zählen
+	# Alle aktuellen Win Flags aus der Gruppe win_flag zählen
 	var win_flags = get_tree().get_nodes_in_group("win_flag")
 	var anzahl_flags := 0
 	
